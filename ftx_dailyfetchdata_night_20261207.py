@@ -14,7 +14,7 @@ Original file is located at
 依原本 GAS 邏輯計算 20 日震幅指標，並寫入「關卡價」試算表的 Daily(夜) 與 夜 分表。
 """
 
-!pip install -q FinMind gspread-dataframe
+#!pip install -q FinMind gspread-dataframe
 
 import os
 import math
