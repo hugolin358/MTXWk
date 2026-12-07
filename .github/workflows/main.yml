@@ -40,6 +40,13 @@ jobs:
       - name: Run forth Python Script
         run: python tx_月合約全日k_gspread__v04_1150227_完成_註解.py
 
+      - name: Run fifth Python Script
+        run: python tx_dailyfetchdata_day_20261207.py
+
+      - name: Run Sixth Python Script
+        run: python  ftx_dailyfetchdata_night_20261207.py     
+      
+
       - name: Install dependencies
         run: pip install requests
 
