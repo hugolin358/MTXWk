@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1mAanLCr91qp21pCtJQeJUOygrgrCch8b
 """
 
-!pip install -q FinMind gspread-dataframe
+#!pip install -q FinMind gspread-dataframe
 
 # -*- coding: utf-8 -*-
 import os
